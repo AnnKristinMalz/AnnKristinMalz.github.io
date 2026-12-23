@@ -99,10 +99,10 @@ body {
 /* ===== Fact box ===== */
 .photo {
   width: 160px;
-  aspect-ratio: 1;            /* square, so the circle is round */
+  aspect-ratio: 4 / 5;        /* same shape as the photo, so little is cropped */
   object-fit: cover;          /* crop instead of stretching */
   object-position: center 35%;
-  border-radius: 50%;
+  border-radius: 50%;         /* oval; use 12px for a rectangle with rounded corners */
 }
 
 .facts p {
